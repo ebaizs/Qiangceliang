@@ -1,0 +1,12 @@
+H5部署提示
+
+请把本目录内全部文件上传至网站同一个目录，不要遗漏 wechat-config.js。
+建议入口地址形式： https://你的备案域名/linuo/index.html
+
+微信小程序中 miniprogram/config.js 的 H5_URL 必须填写上述完整地址。
+
+微信内嵌网页云端接口在 wechat-config.js 中配置。当前默认 file_link.php 地址为：
+https://my-data.qiyu123.xyz/file_link.php
+
+如果服务器地址有变化，请修改 wechat-config.js 中 FILE_LINK_URL。
+跨域访问需要云端 PHP 服务端允许 H5 所在域名。
