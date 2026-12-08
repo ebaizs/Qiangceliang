@@ -1,0 +1,414 @@
+{
+    "PERMISSION_CONFIG": {
+        "userPermissions": {
+            "qiyu": {
+                "name": "超级管理员",
+                "description": "超级管理员",
+                "maxUsage": 0,
+                "permissions": {
+                    "viewAllSites": true,
+                    "addSite": true,
+                    "addItems": true,
+                    "serverLoad": true,
+                    "serverUpload": true,
+                    "backupToFile": true,
+                    "loadFromFile": true,
+                    "editQuote": true,
+                    "viewAllTabs": true,
+                    "editData": true,
+                    "deleteSite": true,
+                    "deleteItems": true,
+                    "showChangeLog": true,
+                    "showPermissionManager": true,
+                    "manageInvoices": true,
+                    "allowedSites": [],
+                    "allowedTabs": []
+                }
+            },
+            "admin": {
+                "name": "超级管理员",
+                "description": "超级管理员",
+                "maxUsage": 0,
+                "permissions": {
+                    "viewAllSites": true,
+                    "addSite": true,
+                    "addItems": true,
+                    "serverLoad": true,
+                    "serverUpload": true,
+                    "backupToFile": true,
+                    "loadFromFile": true,
+                    "editQuote": true,
+                    "viewAllTabs": true,
+                    "editData": true,
+                    "deleteSite": true,
+                    "deleteItems": true,
+                    "showChangeLog": true,
+                    "showPermissionManager": true,
+                    "manageInvoices": true,
+                    "allowedSites": [],
+                    "allowedTabs": []
+                }
+            },
+            "liutan": {
+                "name": "刘潭",
+                "description": "普通用户",
+                "maxUsage": 100,
+                "permissions": {
+                    "viewAllSites": false,
+                    "addSite": false,
+                    "addItems": true,
+                    "serverLoad": true,
+                    "serverUpload": true,
+                    "backupToFile": false,
+                    "loadFromFile": false,
+                    "editQuote": false,
+                    "viewAllTabs": false,
+                    "editData": false,
+                    "deleteSite": false,
+                    "deleteItems": false,
+                    "showChangeLog": false,
+                    "showPermissionManager": false,
+                    "manageInvoices": false,
+                    "allowedSites": [
+                        "mj6atfvwzk4bg0qicw",
+                        "mmgdqbqj00ceibjz5jgi"
+                    ],
+                    "allowedTabs": [
+                        "todoTab",
+                        "requirementTab",
+                        "dailyLogTab",
+                        "drawingTab"
+                    ]
+                }
+            },
+            "wq": {
+                "name": "立诺管理员",
+                "description": "公司管理员",
+                "maxUsage": 0,
+                "permissions": {
+                    "viewAllSites": true,
+                    "addSite": true,
+                    "addItems": true,
+                    "serverLoad": true,
+                    "serverUpload": true,
+                    "backupToFile": true,
+                    "loadFromFile": true,
+                    "editQuote": true,
+                    "viewAllTabs": true,
+                    "editData": true,
+                    "deleteSite": true,
+                    "deleteItems": true,
+                    "showChangeLog": true,
+                    "showPermissionManager": false,
+                    "manageInvoices": true,
+                    "allowedSites": [],
+                    "allowedTabs": []
+                }
+            },
+            "liang": {
+                "name": "梁设计管理员",
+                "description": "公司级管理员，管理本公司所有数据",
+                "maxUsage": 0,
+                "permissions": {
+                    "viewAllSites": true,
+                    "addSite": true,
+                    "addItems": true,
+                    "serverLoad": true,
+                    "serverUpload": true,
+                    "backupToFile": true,
+                    "loadFromFile": true,
+                    "editQuote": true,
+                    "viewAllTabs": true,
+                    "editData": true,
+                    "deleteSite": true,
+                    "deleteItems": true,
+                    "showChangeLog": true,
+                    "showPermissionManager": false,
+                    "manageInvoices": true,
+                    "allowedSites": [],
+                    "allowedTabs": []
+                }
+            },
+            "kun": {
+                "name": "名匠管理员",
+                "description": "公司级管理员，管理本公司所有数据",
+                "maxUsage": 0,
+                "permissions": {
+                    "viewAllSites": true,
+                    "addSite": true,
+                    "addItems": true,
+                    "serverLoad": true,
+                    "serverUpload": true,
+                    "backupToFile": true,
+                    "loadFromFile": true,
+                    "editQuote": true,
+                    "viewAllTabs": true,
+                    "editData": true,
+                    "deleteSite": true,
+                    "deleteItems": true,
+                    "showChangeLog": true,
+                    "showPermissionManager": false,
+                    "manageInvoices": true,
+                    "allowedSites": [],
+                    "allowedTabs": []
+                }
+            },
+            "qiang": {
+                "name": "强哥管理员",
+                "description": "公司级管理员，管理本公司所有数据",
+                "maxUsage": 0,
+                "permissions": {
+                    "viewAllSites": true,
+                    "addSite": true,
+                    "addItems": true,
+                    "serverLoad": true,
+                    "serverUpload": true,
+                    "backupToFile": true,
+                    "loadFromFile": true,
+                    "editQuote": true,
+                    "viewAllTabs": true,
+                    "editData": true,
+                    "deleteSite": true,
+                    "deleteItems": true,
+                    "showChangeLog": true,
+                    "showPermissionManager": false,
+                    "manageInvoices": true,
+                    "allowedSites": [],
+                    "allowedTabs": []
+                }
+            },
+            "guan": {
+                "name": "管基亭",
+                "description": "普通用户权限",
+                "maxUsage": 20,
+                "permissions": {
+                    "viewAllSites": false,
+                    "addSite": true,
+                    "addItems": true,
+                    "serverLoad": true,
+                    "serverUpload": false,
+                    "backupToFile": false,
+                    "loadFromFile": false,
+                    "editQuote": false,
+                    "viewAllTabs": false,
+                    "editData": false,
+                    "deleteSite": false,
+                    "deleteItems": false,
+                    "showChangeLog": false,
+                    "showPermissionManager": false,
+                    "manageInvoices": false,
+                    "allowedSites": [
+                        "mj6atfvwzk4bg0qicw"
+                    ],
+                    "allowedTabs": [
+                        "progressDetailTab",
+                        "todoTab",
+                        "requirementTab",
+                        "drawingTab"
+                    ]
+                }
+            },
+            "pai": {
+                "name": "定制-派",
+                "description": "普通用户权限",
+                "maxUsage": 0,
+                "permissions": {
+                    "viewAllSites": false,
+                    "addSite": true,
+                    "addItems": true,
+                    "serverLoad": true,
+                    "serverUpload": false,
+                    "backupToFile": false,
+                    "loadFromFile": false,
+                    "editQuote": false,
+                    "viewAllTabs": false,
+                    "editData": false,
+                    "deleteSite": false,
+                    "deleteItems": false,
+                    "showChangeLog": false,
+                    "showPermissionManager": false,
+                    "manageInvoices": false,
+                    "allowedSites": [
+                        "mj6atfvwzk4bg0qicw"
+                    ],
+                    "allowedTabs": [
+                        "todoTab"
+                    ]
+                }
+            },
+            "ls": {
+                "name": "罗姗姗",
+                "description": "客户权限（只能查看指定内容）",
+                "maxUsage": 100,
+                "permissions": {
+                    "viewAllSites": false,
+                    "addSite": false,
+                    "addItems": false,
+                    "serverLoad": true,
+                    "serverUpload": false,
+                    "backupToFile": false,
+                    "loadFromFile": false,
+                    "editQuote": false,
+                    "viewAllTabs": false,
+                    "editData": false,
+                    "deleteSite": false,
+                    "deleteItems": false,
+                    "showChangeLog": false,
+                    "showPermissionManager": false,
+                    "manageInvoices": false,
+                    "allowedSites": [
+                        "mv7f7ww0ky4o9ki44j"
+                    ],
+                    "allowedTabs": [
+                        "progressDetailTab",
+                        "todoTab",
+                        "requirementTab",
+                        "dailyLogTab",
+                        "addRemoveTab",
+                        "quoteTab",
+                        "drawingTab"
+                    ]
+                }
+            },
+            "ddk": {
+                "name": "jingmy",
+                "description": "客户权限（只能查看指定内容）",
+                "maxUsage": 100,
+                "permissions": {
+                    "viewAllSites": false,
+                    "addSite": false,
+                    "addItems": false,
+                    "serverLoad": true,
+                    "serverUpload": true,
+                    "backupToFile": true,
+                    "loadFromFile": true,
+                    "editQuote": false,
+                    "viewAllTabs": false,
+                    "editData": false,
+                    "deleteSite": false,
+                    "deleteItems": false,
+                    "showChangeLog": false,
+                    "showPermissionManager": false,
+                    "manageInvoices": false,
+                    "allowedSites": [],
+                    "allowedTabs": []
+                }
+            }
+        }
+    },
+    "builtInUsers": [
+        {
+            "username": "admin",
+            "password": "wang714103",
+            "name": "超级管理员",
+            "isLocal": true,
+            "role": "superadmin",
+            "companyId": null,
+            "companyName": "系统"
+        },
+        {
+            "username": "qiyu",
+            "password": "714103",
+            "name": "超级管理员",
+            "isLocal": true,
+            "role": "superadmin",
+            "companyId": null,
+            "companyName": "系统"
+        },
+        {
+            "username": "liutan",
+            "password": "123",
+            "name": "刘潭",
+            "isLocal": true,
+            "role": "user",
+            "companyId": "linuo",
+            "companyName": "立诺装饰"
+        },
+        {
+            "username": "wq",
+            "password": "8168",
+            "name": "立诺管理员",
+            "isLocal": true,
+            "role": "company_admin",
+            "companyId": "linuo",
+            "companyName": "立诺装饰"
+        },
+        {
+            "username": "liang",
+            "password": "123",
+            "name": "梁设计管理员",
+            "isLocal": true,
+            "role": "company_admin",
+            "companyId": "zhijun",
+            "companyName": "梁-设计"
+        },
+        {
+            "username": "kun",
+            "password": "123",
+            "name": "名匠管理员",
+            "isLocal": true,
+            "role": "company_admin",
+            "companyId": "liukun",
+            "companyName": "名匠装饰"
+        },
+        {
+            "username": "qiang",
+            "password": "123",
+            "name": "强哥管理员",
+            "isLocal": true,
+            "role": "company_admin",
+            "companyId": "liuqiang",
+            "companyName": "强哥装饰"
+        },
+        {
+            "username": "guan",
+            "password": "123",
+            "name": "管基亭",
+            "isLocal": true,
+            "role": "user",
+            "companyId": "linuo",
+            "companyName": "立诺装饰"
+        },
+        {
+            "username": "pai",
+            "password": "123",
+            "name": "定制-派",
+            "isLocal": true,
+            "role": "user",
+            "companyId": "linuo",
+            "companyName": "立诺装饰"
+        },
+        {
+            "username": "ls",
+            "password": "123",
+            "name": "罗姗姗",
+            "isLocal": true,
+            "role": "customer",
+            "companyId": "linuo",
+            "companyName": "立诺装饰"
+        },
+        {
+            "username": "ddk",
+            "password": "123",
+            "name": "jingmy",
+            "isLocal": true,
+            "role": "customer",
+            "companyId": "liangfang",
+            "companyName": "量房工具",
+            "end": "2026.12.31"
+        }
+    ],
+    "COMPANY_NAMES": {
+        "linuo": "立诺装饰",
+        "mingjiang": "名匠装饰",
+        "ruiyan": "睿岩网络",
+        "zhijun": "梁-设计",
+        "zhaobaozhong": "易润装饰",
+        "shichao": "士超建筑",
+        "ceshi": "演示项目",
+        "lining": "李宁商贸",
+        "liangfang": "量房工具"
+    },
+    "exportTime": "2026-11-26T14:33:30.549Z",
+    "exportUser": "超级管理员"
+}
